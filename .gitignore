@@ -1,0 +1,22 @@
+# IDE
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 模型权重 (147 MB, 不上传)
+models/*.pth
+models/*.onnx
+models/*.pt
+
+# SAM 自动标注输出 (生成数据)
+sam_output/
+
+# 标注数据 (图片很大, 本地保留)
+segmentation/
+
+# 原始无人机图片 (每张 ~18 MB, 8 张共 ~140 MB)
+# 如需版本管理, 改用 Git LFS
+raw/
